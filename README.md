@@ -1,0 +1,11 @@
+# dsh-hamster-diet · 仓鼠饮食
+
+## 工具
+
+- `hamster_diet`：仓鼠饮食：按参数返回小宠养护方案。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-hamster-diet
+```
